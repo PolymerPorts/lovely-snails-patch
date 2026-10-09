@@ -82,6 +82,7 @@ public class SnailEntityModelHandler extends ElementHolder {
         this.rideAttachment.getSyncedData().set(LivingEntityAccessor.getDATA_HEALTH_ID(), this.entity.getHealth());
         this.interaction.setCustomName(this.entity.getCustomName());
         this.interaction.setCustomNameVisible(this.entity.isCustomNameVisible());
+        this.interaction.setOnFire(this.entity.isOnFire());
         this.rideAttachment.setYaw(entity.getYRot());
         if (entity.getBbHeight() != this.height) {
             this.height = entity.getBbHeight();
